@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="message">Select a command</h2>
+
+<svg id="canvas" width="800" height="500" style="border:1px solid black;">
+
+  <!-- COMMANDS -->
+  <g id="createCmd">
+    <rect x="10" y="10" width="100" height="40" fill="gray"></rect>
+    <text x="20" y="35">Create</text>
+  </g>
+
+  <g id="moveCmd">
+    <rect x="120" y="10" width="100" height="40" fill="gray"></rect>
+    <text x="140" y="35">Move</text>
+  </g>
+
+  <g id="deleteCmd">
+    <rect x="230" y="10" width="100" height="40" fill="gray"></rect>
+    <text x="250" y="35">Delete</text>
+  </g>
+
+  <!-- SHAPE TYPES (hidden initially) -->
+  <g id="rectCmd" visibility="hidden">
+    <rect x="10" y="60" width="100" height="40" fill="lightblue"></rect>
+    <text x="20" y="85">Rectangle</text>
+  </g>
+
+  <g id="circleCmd" visibility="hidden">
+    <rect x="120" y="60" width="100" height="40" fill="lightgreen"></rect>
+    <text x="140" y="85">Circle</text>
+  </g>
+
+</svg>
+
+<script src="app.js"></script>
+</body>
+</html>
